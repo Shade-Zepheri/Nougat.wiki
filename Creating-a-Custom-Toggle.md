@@ -1,8 +1,9 @@
 Nougat loads its toggles from bundles store in `/Library/Nougat/Toggles/`. Creating your own custom toggle is a simple and straightforward process.
 ***
 # Overview
-1. Clone and build the project. Doing so places the required framework `NougatUI` in the Theos lib directory.
-2. Create a Theos bundle that is similar to this example.
+1. Clone the repo to wherever. 
+2. Go into `NougatServices` and run `make` and then go into `NougatUI` and run `make` as well. This builds the required frameworks for custom toggles and automatically places them in `$THEOS/lib` 
+3. Create a Theos bundle that is similar to this example.
 ***
 Makefile
 ```
